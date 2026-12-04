@@ -1,0 +1,92 @@
+import '../models/exercise.dart';
+
+const List<WorkoutDay> weeklyWorkoutPlan = [
+  WorkoutDay(
+    dayNumber: 1,
+    title: 'اليوم 1: دفع (Push)',
+    subtitle: 'صدر + أكتاف + ترايسبس',
+    focusMuscles: 'الصدر • الكتف الأمامي والجانبي • الترايسبس',
+    exerciseIds: [
+      'chest_bench_press',
+      'chest_incline_db',
+      'chest_cable_fly',
+      'shoulder_overhead_press',
+      'shoulder_lateral_raise',
+      'arms_tricep_pushdown',
+      'arms_overhead_tricep',
+    ],
+  ),
+  WorkoutDay(
+    dayNumber: 2,
+    title: 'اليوم 2: سحب (Pull)',
+    subtitle: 'ظهر + كتف خلفي + بايسبس',
+    focusMuscles: 'الظهر • الكتف الخلفي • البايسبس',
+    exerciseIds: [
+      'back_lat_pulldown',
+      'back_barbell_row',
+      'back_seated_cable_row',
+      'shoulder_face_pull',
+      'arms_bicep_curl',
+      'arms_hammer_curl',
+    ],
+  ),
+  WorkoutDay(
+    dayNumber: 3,
+    title: 'اليوم 3: أرجل وبطن (Legs)',
+    subtitle: 'فخذ أمامي وخلفي + سمانة + بطن',
+    focusMuscles: 'الأرجل الكاملة • السمانة • البطن',
+    exerciseIds: [
+      'legs_squat',
+      'legs_rdl',
+      'legs_leg_press',
+      'legs_calf_raise',
+      'abs_cable_crunch',
+      'abs_plank',
+    ],
+  ),
+  WorkoutDay(
+    dayNumber: 4,
+    title: 'اليوم 4: استشفاء وكارديو',
+    subtitle: 'حرق دهون + تقوية الجذع',
+    focusMuscles: 'القلب • حرق الدهون • البطن',
+    exerciseIds: [
+      'cardio_incline_walk',
+      'abs_plank',
+      'abs_cable_crunch',
+    ],
+  ),
+  WorkoutDay(
+    dayNumber: 5,
+    title: 'اليوم 5: علوي شامل (Upper)',
+    subtitle: 'صدر + ظهر + أكتاف + ذراعين',
+    focusMuscles: 'الجزء العلوي بالكامل',
+    exerciseIds: [
+      'chest_incline_db',
+      'back_lat_pulldown',
+      'shoulder_lateral_raise',
+      'back_seated_cable_row',
+      'arms_bicep_curl',
+      'arms_tricep_pushdown',
+    ],
+  ),
+  WorkoutDay(
+    dayNumber: 6,
+    title: 'اليوم 6: أرجل وكارديو',
+    subtitle: 'تركيز أرجل + مشي مائل',
+    focusMuscles: 'الأرجل • الكارديو',
+    exerciseIds: [
+      'legs_leg_press',
+      'legs_rdl',
+      'legs_calf_raise',
+      'cardio_incline_walk',
+    ],
+  ),
+  WorkoutDay(
+    dayNumber: 7,
+    title: 'اليوم 7: راحة تامة (Rest)',
+    subtitle: 'استشفاء عضلي ونوم جيد',
+    focusMuscles: 'راحة واستشفاء العضلات',
+    isRestDay: true,
+    exerciseIds: [],
+  ),
+];
